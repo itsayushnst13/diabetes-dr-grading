@@ -1,0 +1,12 @@
+# training (GPU, Colab T4):
+torch
+torchvision
+datasets
+# analysis, plots, notebooks, tests:
+numpy
+scipy
+scikit-learn
+opencv-python-headless
+matplotlib
+pandas
+jupyter
